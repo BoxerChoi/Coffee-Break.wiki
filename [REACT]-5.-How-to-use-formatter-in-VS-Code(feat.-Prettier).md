@@ -4,5 +4,5 @@
  F1 > type "format" > Enter (Prettier)  
 
 ### 2. Automatic formatting (Based on VS Code IDE)  
- Input "Ctrl + ," > search "format on save" > checkbox enable
+ Input "Ctrl + ," > search "format on save" > enable checkbox 
  

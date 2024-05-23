@@ -9,7 +9,7 @@ $ npm install gh-pages — save-dev
   **"homepage": "https://${username}.github.io",**  
   "scripts": {  
     **"predeploy": "npm run build",**  
-    **"deploy": "${project_main_branch} -d build",**  
+    **"deploy": "gh-pages -d build",**  
 ...  
 }  
 

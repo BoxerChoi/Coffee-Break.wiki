@@ -6,7 +6,7 @@ $ npm install gh-pages — save-dev
 ### 2. Modifying "package.json"  
 *** Add below command lines**  
   
-  **"homepage": "https://${username}.github.io",**  
+  **"homepage": "https://${username}.github.io/${name_of_repos}",**  
   "scripts": {  
     **"predeploy": "npm run build",**  
     **"deploy": "gh-pages -d build",**  
